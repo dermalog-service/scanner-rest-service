@@ -1,0 +1,12 @@
+api.version: 1.0
+server:
+  servlet:
+    contextPath: /api
+  port: 8032
+
+spring:
+  application:
+    name: fingerprint-scanner-service
+  banner.location: classpath:banner.txt
+
+
